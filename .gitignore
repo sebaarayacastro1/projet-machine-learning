@@ -13,3 +13,6 @@ Thumbs.db
 
 # Résultats générés
 outputs/
+
+# Fichiers des données
+data/
